@@ -1,0 +1,32 @@
+# 模型权重 (~2.5GB)
+official_models/
+
+# 输出结果
+output/
+
+# PDF 原文
+*.pdf
+
+# 图片测试文件
+*.png
+*.jpg
+
+# 缓存
+func_ret/
+locks/
+temp/
+.fonts/
+fonts/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.venv_*/
+
+# VS Code
+.vscode/
+
+# 系统
+Thumbs.db
+.DS_Store
